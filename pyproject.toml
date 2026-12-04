@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-sentinel"
+version = "0.1.0"
+description = "Directional OpenAPI compatibility analysis for API maintainers"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+contract-sentinel = "contract_sentinel.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["contract_sentinel*"]
